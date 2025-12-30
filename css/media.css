@@ -1,0 +1,103 @@
+@media screen and (min-width: 576px) {
+    body{
+        padding: 10px;
+    }
+    .mycard{
+        width: 100%;
+        margin-left: 0px;
+    }
+    span.icon-color{
+    width: 22%;    
+    }
+    .book-bg{
+    width: 20%;
+    }
+    span.icon-color2{
+    width: 10%;
+    }
+
+}
+
+
+
+
+@media screen and (min-width: 768px) {
+    
+    .mycard{
+        width: 105%;
+        margin-left: -10px;
+    }
+    .nav-icons span{
+        border-radius: 10px;
+        cursor: pointer;
+        transition: all 0.2s;
+    }
+    .nav-icons span:hover{
+        background-color: rgba(204, 204, 204, 0.437);
+    }
+    button.width-screens{
+        width: 150px;
+    }
+    span.icon-color{
+    width: 25%;    
+    }
+    .book-bg{
+    width: 15%;
+    }
+    span.icon-color2{
+    width: 7%;
+    }
+
+}    
+
+
+
+
+@media screen and (min-width: 992px) {
+    .mycard{
+        width: 100%;
+        margin-left: 2px;
+    }
+    
+    span.icon-color{
+    width: 20%;    
+    }
+    .book-bg{
+    width: 10%;
+    }
+    span.icon-color2{
+    width: 6%;
+    }
+
+}   
+
+
+
+
+@media screen and (min-width: 1200px) {
+    .mycontainer-xl{
+    width: 95%;
+    }
+    .left-side{
+        width: 70%;
+    }
+    .mycard{
+        width: 100%;
+        margin-left: -10px;
+    }
+
+    .right-side{
+        margin-left: 30px;
+        width: 30%;
+    }
+    span.icon-color{
+    width: 15%;    
+    }
+    .book-bg{
+    width: 12%;
+    }
+    span.icon-color2{
+    width: 15%;
+    }
+
+}
